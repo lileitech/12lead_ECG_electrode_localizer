@@ -33,7 +33,10 @@ If you find this code useful in your research, please consider citing:
   title={Personalized Topology-Informed Localization of Standard 12-Lead ECG Electrode Placement from Incomplete Cardiac MRIs for Efficient Cardiac Digital Twins},
   author={Li, Lei and Smith, Hannah and Lyu, Yilin and Qian, Shuang and Camps, Julia and Rodriguez, Blanca and Banerjee, Abhirup and Grau, Vicente},
   journal={Medical Image Analysis},
-  year={2025}
+  volume={101},
+  pages={103472},
+  year={2025},
+  publisher={Elsevier}
 }
 
 ```
